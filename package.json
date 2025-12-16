@@ -5,11 +5,11 @@
   "description": "",
   "main": "index.js",
   "bin": {
-    "lightweight-cli": "dist/index.js"
+    "nest-quick": "dist/index.js"
   },
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch"
+    "build": "tsup && node scripts/copy-templates.js",
+    "dev": "tsup --watch --onSuccess \"node scripts/copy-templates.js\""
   },
   "keywords": [],
   "author": "",
@@ -21,6 +21,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "commander": "^14.0.2"
+    "commander": "^14.0.2",
+    "fs-extra": "^11.3.2"
   }
 }

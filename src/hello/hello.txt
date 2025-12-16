@@ -1,1 +1,1 @@
-Hello Text File
+Hello from template.
