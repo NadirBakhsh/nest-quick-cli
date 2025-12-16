@@ -9,7 +9,7 @@ const program = new Command()
 
 program
   .name("nest-quick")
-  .description("Lightweight CLI starter")
+  .description("A lightweight CLI to add templates to NestJS projects")
   .version("1.0.0")
 
 program
