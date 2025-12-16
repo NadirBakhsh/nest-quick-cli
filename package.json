@@ -1,11 +1,11 @@
 {
-  "name": "nest-quick",
+  "name": "lightweight-cli-starter",
   "version": "1.0.0",
   "type": "module",
   "description": "",
   "main": "index.js",
   "bin": {
-    "nest-quick": "dist/index.js"
+    "lightweight-cli": "dist/index.js"
   },
   "scripts": {
     "build": "tsup",
@@ -16,19 +16,11 @@
   "license": "ISC",
   "packageManager": "pnpm@10.20.0",
   "devDependencies": {
-    "@types/fs-extra": "^11.0.4",
     "@types/node": "^25.0.2",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@nestjs/common": "^11.1.9",
-    "@nestjs/config": "^4.0.2",
-    "@nestjs/typeorm": "^11.0.0",
-    "commander": "^14.0.2",
-    "execa": "^9.6.1",
-    "fs-extra": "^11.3.2",
-    "pg": "^8.16.3",
-    "typeorm": "^0.3.28"
+    "commander": "^14.0.2"
   }
 }

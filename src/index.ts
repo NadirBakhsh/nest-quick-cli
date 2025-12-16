@@ -4,16 +4,14 @@ import { Command } from "commander"
 const program = new Command()
 
 program
-  .name("hello-cli")
-  .description("Simple hello CLI example")
+  .name("lightweight-cli")
+  .description("Lightweight CLI starter")
   .version("1.0.0")
 
-program
-  .command("hello")
-  .description("Print a friendly greeting")
-  .option("-n, --name <name>", "Your name", "World")
-  .action((opts) => {
-    console.log(`Hello, ${opts.name}!`)
-  })
+// Add your commands below. By default, show help when no command is provided.
+program.action(() => {
+  program.help()
+})
 
 program.parse(process.argv)
+ 
