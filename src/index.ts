@@ -1,19 +1,19 @@
 #!/usr/bin/env node
 import { Command } from "commander"
-import { setup } from "./commands/setup.js"
 
 const program = new Command()
 
 program
-  .name("nest-quick")
-  .description("NestJS quick project setup (postgres/mongodb)")
-  .version("0.1.0")
+  .name("hello-cli")
+  .description("Simple hello CLI example")
+  .version("1.0.0")
 
 program
-  .command("setup")
-  .argument("<db>", "postgres | mongodb")
-  .action(async (db) => {
-    await setup(db)
+  .command("hello")
+  .description("Print a friendly greeting")
+  .option("-n, --name <name>", "Your name", "World")
+  .action((opts) => {
+    console.log(`Hello, ${opts.name}!`)
   })
 
 program.parse(process.argv)
