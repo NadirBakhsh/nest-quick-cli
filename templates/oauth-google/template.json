@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "@nestjs/passport",
+    "passport",
+    "passport-google-oauth20",
+    "@nestjs/jwt"
+  ],
+  "devDependencies": [
+    "@types/passport-google-oauth20"
+  ],
+  "provider": "google",
+  "type": "oauth"
+}

@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "firebase-admin",
+    "@nestjs/jwt",
+    "class-validator",
+    "class-transformer"
+  ],
+  "devDependencies": [],
+  "provider": "firebase",
+  "type": "firebase-auth"
+}
